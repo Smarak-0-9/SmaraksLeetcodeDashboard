@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0027-remove-element](https://github.com/Smarak-0-9/SmaraksLeetcodeDashboard/tree/master/0027-remove-element) |
 | [0189-rotate-array](https://github.com/Smarak-0-9/SmaraksLeetcodeDashboard/tree/master/0189-rotate-array) |
 | [0994-rotting-oranges](https://github.com/Smarak-0-9/SmaraksLeetcodeDashboard/tree/master/0994-rotting-oranges) |
 ## Breadth-First Search
@@ -39,5 +40,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0027-remove-element](https://github.com/Smarak-0-9/SmaraksLeetcodeDashboard/tree/master/0027-remove-element) |
 | [0189-rotate-array](https://github.com/Smarak-0-9/SmaraksLeetcodeDashboard/tree/master/0189-rotate-array) |
 <!---LeetCode Topics End-->
